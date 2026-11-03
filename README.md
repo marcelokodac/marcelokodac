@@ -1,4 +1,4 @@
-## Olá eu sou Marcelo Kodac, CEO & Desenvolvedor da HospedaSites
+## Marcelo Kodac - CEO da HospedaSites & Frigatti
   <a href="https://github.com/marcelokodac">
  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=marcelokodac&layout=compact&langs_count=7&theme=dracula"/>
  
